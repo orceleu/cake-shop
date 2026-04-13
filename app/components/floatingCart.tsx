@@ -14,7 +14,7 @@ export default function FloatingCart() {
     <div className="fixed bottom-6 right-6 z-[100] flex flex-col items-end gap-3">
       {/* Tooltip Total */}
       <div className="bg-white px-4 py-2 rounded-lg shadow-xl border border-pink-100 text-pink-600 font-bold animate-bounce">
-        Total: {total}€
+        Total: {total}$
       </div>
 
       <div className="flex gap-2">

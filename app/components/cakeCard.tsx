@@ -38,7 +38,7 @@ export default function CakeCard({
       <div className="p-6">
         <div className="flex justify-between items-start mb-2">
           <h3 className="text-xl font-serif font-bold text-gray-800">{name}</h3>
-          <span className="text-lg font-bold text-pink-600">{price}€</span>
+          <span className="text-lg font-bold text-pink-600">{price}$</span>
         </div>
         <p className="text-gray-500 text-sm mb-4">
           Saveur : <span className="text-pink-400">{flavor}</span>

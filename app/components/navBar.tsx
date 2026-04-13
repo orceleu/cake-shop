@@ -7,8 +7,8 @@ export default function Navbar() {
   const { cart } = useCart();
   return (
     <nav className="flex justify-between items-center px-8 py-4 bg-white border-b border-pink-100 sticky top-0 z-50">
-      <div className="text-2xl font-serif font-bold text-pink-500 tracking-tight">
-        DÉLICE<span className="text-pink-300">CAKES</span>
+      <div className="md:text-2xl font-serif font-bold text-pink-500 tracking-tight">
+        Whip<span className="  text-pink-300">Appeal</span>
       </div>
       <div className="space-x-8 font-medium text-gray-600">
         <Link href="/" className="hover:text-pink-500 transition">

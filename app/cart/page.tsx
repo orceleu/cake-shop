@@ -71,7 +71,7 @@ export default function CartPage() {
                       <h3 className="font-bold text-lg text-gray-800">
                         {item.name}
                       </h3>
-                      <p className="font-bold text-pink-600">{item.price}€</p>
+                      <p className="font-bold text-pink-600">{item.price}$</p>
                     </div>
                     <p className="text-sm text-gray-400 mb-3"></p>
 
@@ -118,7 +118,7 @@ export default function CartPage() {
                 <div className="space-y-4 mb-8">
                   <div className="flex justify-between text-gray-600">
                     <span>Sous-total</span>
-                    <span>9€</span>
+                    <span>9$</span>
                   </div>
                   <div className="flex justify-between text-gray-600">
                     <span>Livraison</span>
@@ -128,7 +128,7 @@ export default function CartPage() {
                   <div className="flex justify-between items-end">
                     <span className="text-gray-900 font-bold">Total TTC</span>
                     <span className="text-3xl font-bold text-pink-600 leading-none">
-                      9€
+                      9$
                     </span>
                   </div>
                 </div>
